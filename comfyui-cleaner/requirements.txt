@@ -1,0 +1,3 @@
+Pillow
+litelama==0.1.7
+
